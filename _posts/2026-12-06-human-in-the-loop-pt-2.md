@@ -6,8 +6,8 @@ categories: [AI, Agentic, Architecture, Python]
 ---
 
 # Human-in-the-loop: asynchronous approval
+You could already see a simple implementation of human-in-the-loop in [my last post](https://7h4r05.github.io/ai/agentic/architecture/python/2026/11/22/human-in-the-loop.html) where I also mentioned that next time I'd focus on a more realistic example in which the communication is asynchronous. Now the reviewer is in a different application and the requester doesn't wait for the review. Additionally, I'll add context management so the reviewer sees the whole conversation behind a request, and a rejected request can be revised later without losing the original question. The post shows only the key parts of the code. Full code is available [here]((https://github.com/7h4r05/2026-12-06-human-in-the-loop-pt-2)](https://github.com/7h4r05/2026-12-06-human-in-the-loop-pt-2).
 
-You could already see a simple implementation of human-in-the-loop in [my last post](https://7h4r05.github.io/ai/agentic/architecture/python/2026/11/22/human-in-the-loop.html) where I also mentioned that next time I'd focus on a more realistic example in which the communication is asynchronous. Now the reviewer is in a different application and the requester doesn't wait for the review. Additionally, I'll add context management so the reviewer sees the whole conversation behind a request, and a rejected request can be revised later without losing the original question. The post shows only the key parts of the code. Full code is available [here]([link](https://github.com/7h4r05/2026-12-06-human-in-the-loop-pt-2)).
 
 ## Architecture
 
